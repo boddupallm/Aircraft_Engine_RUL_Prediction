@@ -39,6 +39,8 @@ The aim of this study is to develop and comparatively evaluate machine learning 
 
 **RQ3.** How does the predictive performance of the selected models vary across the four C-MAPSS subsets (FD001–FD004), which represent different operating conditions and degradation scenarios?
 
+Google colab url : https://colab.research.google.com/drive/18XtSuZXJ2Hb5XrlU8AHQSyQME9LhF2nX?usp=sharing
+
 ## 5. Dataset Description
 
 **Dataset name:** Modified CMAPSS Dataset (Turbofan Engine Degradation)  
