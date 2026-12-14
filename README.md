@@ -177,17 +177,5 @@ The project is not intended to propose a new learning algorithm. Its contributio
 aircraft-engine-rul/
 ├── README.md
 ├── CMAPSS_Complete_Pipeline_colob.ipynb
-├── data/
-│   ├── train_FD001.csv
-│   ├── test_FD001.csv
-│   ├── RUL_FD001.csv
-│   ├── train_FD002.csv
-│   ├── test_FD002.csv
-│   ├── RUL_FD002.csv
-│   ├── train_FD003.csv
-│   ├── test_FD003.csv
-│   ├── RUL_FD003.csv
-│   ├── train_FD004.csv
-│   ├── test_FD004.csv
-│   └── RUL_FD004.csv
+
 ```
